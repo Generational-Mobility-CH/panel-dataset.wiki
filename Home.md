@@ -18,5 +18,3 @@ TODO: This project is licensed under the _XXX_ License - see the [LICENSE.md](LI
 TODO:
 - Thank everyone who provided data...
 - ... and helped in building this project
-
-![Built at the Sociology Department UZH](https://img.shields.io/badge/Built%20at%20the%20Sociology%20Department%20at%20UZH-blue)
